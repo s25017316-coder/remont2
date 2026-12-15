@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://skservis-almaty.kz/sitemap.xml
